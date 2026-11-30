@@ -1,0 +1,11 @@
+# All modules the project needs (versions used for the reported results).
+# torch with CUDA 12.8 comes from the PyTorch index:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+transformers==5.23.0
+tokenizers==0.23.3
+safetensors==0.8.0
+reportlab==5.1.0
+matplotlib==3.11.2

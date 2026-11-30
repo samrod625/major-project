@@ -1,0 +1,19 @@
+# environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# licensed data and large generated files (not for GitHub)
+datasets/
+models/
+features/
+*.pt
+*.pth
+*.h5
+*.bin
+*.safetensors
+
+# logs and scratch
+results/*.log
+*.log
